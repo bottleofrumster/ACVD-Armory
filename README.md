@@ -4,9 +4,9 @@ An unofficial offline parts catalogue, assembly planner and 3D preview for Armor
 
 ## Download and run
 
-Download [**ACVD-Armory.zip**](https://github.com/bottleofrumster/ACVD-Armory/releases/download/v2026.12.10/ACVD-Armory.zip) from the [Releases page](https://github.com/bottleofrumster/ACVD-Armory/releases/tag/v2026.12.10). Extract it, then open **ACVD Armory.html** in Firefox or another modern browser. Keep the downloaded HTML intact: it includes the parts catalogue, models, textures and other assets needed to run offline.
+Download **ACVD Armory - Share.zip** from this repository’s Releases page. Extract it, then open **ACVD Armory.html** in Firefox or another browser. it includes the parts catalogue, models, textures and other assets ported from the game so the file is large. if there are requests ill make a version without those assets.
 
-The 3D preview requires WebGL. Some calculated statistics are estimates and are marked in the interface.
+The 3D preview requires WebGL. 
 
 ## Features
 
